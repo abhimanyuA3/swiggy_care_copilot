@@ -42,6 +42,7 @@ python -m src.agent
 python -m src.predict
 uvicorn app:app --host 127.0.0.1 --port 8000
 ```
+Go to 'http://127.0.0.1:8000/docs' 
 
 ## Repository layout
 
